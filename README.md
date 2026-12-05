@@ -13,7 +13,7 @@ Stereo audio amplifier built around two LM386N-1 power amps.
 - Top-layer routing, bottom-layer ground pour
 - Fixes: needs two audio jacks, 20 mil away from border for the ground pour
 
-<img src="images/screenshot.png" alt="Project Screenshot" width="500">
+<img src="Project1-LM386/LM386Soldered.jpeg" alt="Project Screenshot" width="500">
 
 ### [Project 2 – Temperature Alarm Click Board](Project2-TempAlarm/)
 mikroBUS™ Click-format board for remote temperature sensing and alarm indication.
@@ -26,7 +26,7 @@ mikroBUS™ Click-format board for remote temperature sensing and alarm indicati
 - 2-layer, mostly SMD (1206, SOT-23, VSSOP-8, SC-70-6), 1.2" × 1.7"
 - Hand-routed, bottom ground pour, Gerbers verified on JLCPCB
 
-<img src="images/screenshot.png" alt="Project Screenshot" width="500">
+<img src="Project2-TempAlarm/tempalarm.jpeg" alt="Project Screenshot" width="500">
 
 ### [Project 3 – PIC32MX Clicker Development Board](Project%203%20-%20Microcontroller//)
 4-layer microcontroller development board based on the MikroE PIC32MX Clicker, with a mikroBUS™ host socket for Click add-on boards.
@@ -41,10 +41,11 @@ mikroBUS™ Click-format board for remote temperature sensing and alarm indicati
 - Critical nets (USB, crystals, decoupling, power) hand-routed; remaining signals autorouted and cleaned up by hand
 - 1.5" × 3.5", four 125 mil non-plated mounting holes; DRC clean, Gerbers verified on JLCPCB
 
-<img src="images/screenshot.png" alt="Project Screenshot" width="500">
+<img src="Project 3 - Microcontroller/PIC32microcontrollerboard.jpeg" alt="Project Screenshot" width="500">
 
-- Both temperature alarm and Microcontroller together
+### [Both temperature alarm and Microcontroller together]
 
+<img src="Temp&Microcontroller.jpeg" alt="Project Screenshot" width="500">
 
 ## Repository contents
 Each project folder contains:
